@@ -1,0 +1,63 @@
+# 🎤 AUDIO SLOŽKA
+
+Do této složky vložte všechny vaše MP3 nahrávky.
+
+## ✅ Kontrolní seznam souborů:
+
+Musíte nahrát **26 MP3 souborů** s těmito přesnými názvy:
+
+### ÚVOD (2)
+- uvod_vyber_obtiznost.mp3
+- obtiznost_lehka.mp3
+
+### INSTRUKCE (5)
+- najdi_cervenou.mp3
+- najdi_zelenou.mp3
+- najdi_modrou.mp3
+- najdi_cernou.mp3
+- najdi_bilou.mp3
+
+### POCHVALY (3)
+- spravne.mp3
+- vyborne.mp3
+- super.mp3
+
+### POCHVALY S BARVOU (5)
+- vyborne_cervena.mp3
+- vyborne_zelena.mp3
+- vyborne_modra.mp3
+- vyborne_cerna.mp3
+- vyborne_bila.mp3
+
+### OPRAVY (5)
+- tohle_je_cervena.mp3
+- tohle_je_zelena.mp3
+- tohle_je_modra.mp3
+- tohle_je_cerna.mp3
+- tohle_je_bila.mp3
+
+### ZKUS NAJÍT (5)
+- zkus_najit_cervenou.mp3
+- zkus_najit_zelenou.mp3
+- zkus_najit_modrou.mp3
+- zkus_najit_cernou.mp3
+- zkus_najit_bilou.mp3
+
+### OSTATNÍ (1)
+- zkus_znovu.mp3
+
+---
+
+## ⚠️ DŮLEŽITÉ
+
+- Všechny názvy **malými písmeny**
+- Bez háčků a čárek (ě → e, á → a, atd.)
+- Podtržítka mezi slovy (ne mezery!)
+- Formát: **MP3**
+- Kvalita: 128 kbps stačí
+
+---
+
+Po nahrání by tato složka měla obsahovat 26 MP3 souborů.
+
+**Tento soubor můžete smazat po vložení audio souborů.**

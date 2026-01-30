@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Naučme se barvy! 🎨</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Tlačítko ZPĚT (vlevo nahoře) -->
+    <button id="backButton" class="corner-button back-button" style="display: none;" aria-label="Zpět">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+            <path d="M19 12H5M12 19l-7-7 7-7"/>
+        </svg>
+    </button>
+
+    <!-- Tlačítko ZOPAKOVAT (vpravo - celý okraj) -->
+    <button id="repeatButton" class="repeat-button" aria-label="Řekni to znovu">
+        <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z"/>
+        </svg>
+    </button>
+
+    <!-- Ikona RODIČOVSKÉHO MENU (vlevo dole) -->
+    <button id="parentButton" class="corner-button parent-button" aria-label="Rodičovské menu">
+        <span class="parent-icon">🔒</span>
+    </button>
+
+    <!-- RODIČOVSKÉ MENU (skryté) -->
+    <div id="parentMenu" class="parent-menu hidden">
+        <div class="parent-menu-content">
+            <button class="close-menu" id="closeParentMenu">✕</button>
+            <h2>📊 Statistiky</h2>
+            <div class="stats">
+                <div class="stat-item">
+                    <span class="stat-label">Celkem kol:</span>
+                    <span class="stat-value" id="totalRounds">0</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">Úspěšných hned:</span>
+                    <span class="stat-value" id="correctFirst">0</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">Úspěšnost:</span>
+                    <span class="stat-value" id="successRate">0%</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">Nejtěžší barva:</span>
+                    <span class="stat-value" id="hardestColor">—</span>
+                </div>
+            </div>
+            <h3>🎨 Úspěšnost podle barev:</h3>
+            <div id="colorStats" class="color-stats"></div>
+            <button class="reset-stats" id="resetStats">🔄 Vynulovat statistiky</button>
+        </div>
+    </div>
+
+    <!-- ÚVODNÍ OBRAZOVKA -->
+    <div id="menuScreen" class="screen active">
+        <div class="menu-content">
+            <h1 class="game-title">
+                <span class="title-line">Nauč se</span>
+                <span class="title-line rainbow">BARVY!</span>
+            </h1>
+            <div class="difficulty-buttons">
+                <button class="difficulty-btn" data-difficulty="lehka">
+                    <div class="difficulty-icon">★</div>
+                    <div class="difficulty-name">Lehká</div>
+                    <div class="difficulty-desc">5 barev</div>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- HERNÍ OBRAZOVKA -->
+    <div id="gameScreen" class="screen">
+        <div id="colorGrid" class="color-grid"></div>
+    </div>
+
+    <!-- KONFETY (pro animaci úspěchu) -->
+    <canvas id="confetti"></canvas>
+
+    <script src="script.js"></script>
+</body>
+</html>
